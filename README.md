@@ -1,2 +1,2 @@
 # marizcute
-cutemariz
+cutemariz cute daw ako sabi ni maam
